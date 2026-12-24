@@ -1,2 +1,2 @@
-imamsarr/*.zip filter=lfs diff=lfs merge=lfs -text
-imamsarr/002.zip filter=lfs diff=lfs merge=lfs -text
+# Audio archives are ordinary Git files, not Git LFS: the app downloads them
+# directly, and LFS bandwidth is capped every month. Keep each file under 100 MB.
