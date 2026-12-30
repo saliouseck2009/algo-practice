@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T09:37:08Z",
+ "generatedAt": "2026-12-30T12:36:18Z",
  "reciters": [
   {
    "id": "imamsarr",
@@ -701,6 +701,4563 @@
     "114": {
      "bytes": 205407,
      "version": 1
+    }
+   }
+  },
+  {
+   "id": "wolof-imamsarr-22k",
+   "name": "Imam Sarr",
+   "arabicName": "إمام سار",
+   "content": "wolof",
+   "baseUrl": "https://github.com/saliouseck2009/wolof_quran_content/releases/download/wolof-imamsarr-22k-v1",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 566622,
+     "version": 1
+    },
+    "2": {
+     "bytes": 59305809,
+     "version": 1
+    },
+    "3": {
+     "bytes": 33706407,
+     "version": 1
+    },
+    "4": {
+     "bytes": 35343099,
+     "version": 1
+    },
+    "5": {
+     "bytes": 25844323,
+     "version": 1
+    },
+    "6": {
+     "bytes": 29686825,
+     "version": 1
+    },
+    "7": {
+     "bytes": 29107352,
+     "version": 1
+    },
+    "8": {
+     "bytes": 10259874,
+     "version": 1
+    },
+    "9": {
+     "bytes": 23523433,
+     "version": 1
+    },
+    "10": {
+     "bytes": 15000965,
+     "version": 1
+    },
+    "11": {
+     "bytes": 17578004,
+     "version": 1
+    },
+    "12": {
+     "bytes": 17070687,
+     "version": 1
+    },
+    "13": {
+     "bytes": 8097576,
+     "version": 1
+    },
+    "14": {
+     "bytes": 7635771,
+     "version": 1
+    },
+    "15": {
+     "bytes": 6408415,
+     "version": 1
+    },
+    "16": {
+     "bytes": 17370769,
+     "version": 1
+    },
+    "17": {
+     "bytes": 15173147,
+     "version": 1
+    },
+    "18": {
+     "bytes": 16531212,
+     "version": 1
+    },
+    "19": {
+     "bytes": 9763495,
+     "version": 1
+    },
+    "20": {
+     "bytes": 13178063,
+     "version": 1
+    },
+    "21": {
+     "bytes": 12197589,
+     "version": 1
+    },
+    "22": {
+     "bytes": 12291026,
+     "version": 1
+    },
+    "23": {
+     "bytes": 10432714,
+     "version": 1
+    },
+    "24": {
+     "bytes": 13252854,
+     "version": 1
+    },
+    "25": {
+     "bytes": 9048410,
+     "version": 1
+    },
+    "26": {
+     "bytes": 13768409,
+     "version": 1
+    },
+    "27": {
+     "bytes": 12066796,
+     "version": 1
+    },
+    "28": {
+     "bytes": 13977629,
+     "version": 1
+    },
+    "29": {
+     "bytes": 8843031,
+     "version": 1
+    },
+    "30": {
+     "bytes": 7320576,
+     "version": 1
+    },
+    "31": {
+     "bytes": 4524193,
+     "version": 1
+    },
+    "32": {
+     "bytes": 3551419,
+     "version": 1
+    },
+    "33": {
+     "bytes": 12833467,
+     "version": 1
+    },
+    "34": {
+     "bytes": 8130623,
+     "version": 1
+    },
+    "35": {
+     "bytes": 6879004,
+     "version": 1
+    },
+    "36": {
+     "bytes": 6833603,
+     "version": 1
+    },
+    "37": {
+     "bytes": 8844864,
+     "version": 1
+    },
+    "38": {
+     "bytes": 7633848,
+     "version": 1
+    },
+    "39": {
+     "bytes": 10298532,
+     "version": 1
+    },
+    "40": {
+     "bytes": 11050584,
+     "version": 1
+    },
+    "41": {
+     "bytes": 7978067,
+     "version": 1
+    },
+    "42": {
+     "bytes": 7370258,
+     "version": 1
+    },
+    "43": {
+     "bytes": 7800711,
+     "version": 1
+    },
+    "44": {
+     "bytes": 3268150,
+     "version": 1
+    },
+    "45": {
+     "bytes": 4001408,
+     "version": 1
+    },
+    "46": {
+     "bytes": 5533871,
+     "version": 1
+    },
+    "47": {
+     "bytes": 4652480,
+     "version": 1
+    },
+    "48": {
+     "bytes": 5013972,
+     "version": 1
+    },
+    "49": {
+     "bytes": 3074613,
+     "version": 1
+    },
+    "50": {
+     "bytes": 3736367,
+     "version": 1
+    },
+    "51": {
+     "bytes": 3879728,
+     "version": 1
+    },
+    "52": {
+     "bytes": 3361009,
+     "version": 1
+    },
+    "53": {
+     "bytes": 3646702,
+     "version": 1
+    },
+    "54": {
+     "bytes": 3575802,
+     "version": 1
+    },
+    "55": {
+     "bytes": 4651364,
+     "version": 1
+    },
+    "56": {
+     "bytes": 4686764,
+     "version": 1
+    },
+    "57": {
+     "bytes": 5675394,
+     "version": 1
+    },
+    "58": {
+     "bytes": 4082285,
+     "version": 1
+    },
+    "59": {
+     "bytes": 4505244,
+     "version": 1
+    },
+    "60": {
+     "bytes": 3138073,
+     "version": 1
+    },
+    "61": {
+     "bytes": 1701018,
+     "version": 1
+    },
+    "62": {
+     "bytes": 1505122,
+     "version": 1
+    },
+    "63": {
+     "bytes": 1503239,
+     "version": 1
+    },
+    "64": {
+     "bytes": 2379130,
+     "version": 1
+    },
+    "65": {
+     "bytes": 2391501,
+     "version": 1
+    },
+    "66": {
+     "bytes": 2377080,
+     "version": 1
+    },
+    "67": {
+     "bytes": 3362503,
+     "version": 1
+    },
+    "68": {
+     "bytes": 3127458,
+     "version": 1
+    },
+    "69": {
+     "bytes": 2934988,
+     "version": 1
+    },
+    "70": {
+     "bytes": 2340288,
+     "version": 1
+    },
+    "71": {
+     "bytes": 1937484,
+     "version": 1
+    },
+    "72": {
+     "bytes": 2472264,
+     "version": 1
+    },
+    "73": {
+     "bytes": 1749667,
+     "version": 1
+    },
+    "74": {
+     "bytes": 2609365,
+     "version": 1
+    },
+    "75": {
+     "bytes": 1755172,
+     "version": 1
+    },
+    "76": {
+     "bytes": 2419057,
+     "version": 1
+    },
+    "77": {
+     "bytes": 1772446,
+     "version": 1
+    },
+    "78": {
+     "bytes": 1853183,
+     "version": 1
+    },
+    "79": {
+     "bytes": 2302863,
+     "version": 1
+    },
+    "80": {
+     "bytes": 1599466,
+     "version": 1
+    },
+    "81": {
+     "bytes": 1262162,
+     "version": 1
+    },
+    "82": {
+     "bytes": 714078,
+     "version": 1
+    },
+    "83": {
+     "bytes": 1652384,
+     "version": 1
+    },
+    "84": {
+     "bytes": 1054254,
+     "version": 1
+    },
+    "85": {
+     "bytes": 980192,
+     "version": 1
+    },
+    "86": {
+     "bytes": 750663,
+     "version": 1
+    },
+    "87": {
+     "bytes": 693180,
+     "version": 1
+    },
+    "88": {
+     "bytes": 1088623,
+     "version": 1
+    },
+    "89": {
+     "bytes": 1582624,
+     "version": 1
+    },
+    "90": {
+     "bytes": 761821,
+     "version": 1
+    },
+    "91": {
+     "bytes": 681714,
+     "version": 1
+    },
+    "92": {
+     "bytes": 832763,
+     "version": 1
+    },
+    "93": {
+     "bytes": 416338,
+     "version": 1
+    },
+    "94": {
+     "bytes": 291702,
+     "version": 1
+    },
+    "95": {
+     "bytes": 400372,
+     "version": 1
+    },
+    "96": {
+     "bytes": 748975,
+     "version": 1
+    },
+    "97": {
+     "bytes": 208862,
+     "version": 1
+    },
+    "98": {
+     "bytes": 683957,
+     "version": 1
+    },
+    "99": {
+     "bytes": 368397,
+     "version": 1
+    },
+    "100": {
+     "bytes": 505364,
+     "version": 1
+    },
+    "101": {
+     "bytes": 470880,
+     "version": 1
+    },
+    "102": {
+     "bytes": 275820,
+     "version": 1
+    },
+    "103": {
+     "bytes": 172932,
+     "version": 1
+    },
+    "104": {
+     "bytes": 378945,
+     "version": 1
+    },
+    "105": {
+     "bytes": 210116,
+     "version": 1
+    },
+    "106": {
+     "bytes": 190584,
+     "version": 1
+    },
+    "107": {
+     "bytes": 258794,
+     "version": 1
+    },
+    "108": {
+     "bytes": 157049,
+     "version": 1
+    },
+    "109": {
+     "bytes": 204362,
+     "version": 1
+    },
+    "110": {
+     "bytes": 183381,
+     "version": 1
+    },
+    "111": {
+     "bytes": 245642,
+     "version": 1
+    },
+    "112": {
+     "bytes": 141891,
+     "version": 1
+    },
+    "113": {
+     "bytes": 228089,
+     "version": 1
+    },
+    "114": {
+     "bytes": 221080,
+     "version": 1
+    }
+   }
+  },
+  {
+   "id": "husary",
+   "name": "Mahmoud Khalil Al-Husary",
+   "arabicName": "محمود خليل الحصري",
+   "content": "arabic",
+   "allowVideoExport": true,
+   "layout": "foundation",
+   "verseUrl": "https://mirrors.quranicaudio.com/everyayah/Husary_64kbps/{surah}{ayah}.mp3",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 387229,
+     "version": 1
+    },
+    "2": {
+     "bytes": 95879624,
+     "version": 1
+    },
+    "3": {
+     "bytes": 55267282,
+     "version": 1
+    },
+    "4": {
+     "bytes": 55332101,
+     "version": 1
+    },
+    "5": {
+     "bytes": 44535460,
+     "version": 1
+    },
+    "6": {
+     "bytes": 51013911,
+     "version": 1
+    },
+    "7": {
+     "bytes": 51954740,
+     "version": 1
+    },
+    "8": {
+     "bytes": 20022641,
+     "version": 1
+    },
+    "9": {
+     "bytes": 41536178,
+     "version": 1
+    },
+    "10": {
+     "bytes": 28536213,
+     "version": 1
+    },
+    "11": {
+     "bytes": 26429887,
+     "version": 1
+    },
+    "12": {
+     "bytes": 27452646,
+     "version": 1
+    },
+    "13": {
+     "bytes": 13009333,
+     "version": 1
+    },
+    "14": {
+     "bytes": 13263438,
+     "version": 1
+    },
+    "15": {
+     "bytes": 10876196,
+     "version": 1
+    },
+    "16": {
+     "bytes": 28050720,
+     "version": 1
+    },
+    "17": {
+     "bytes": 24225174,
+     "version": 1
+    },
+    "18": {
+     "bytes": 22955407,
+     "version": 1
+    },
+    "19": {
+     "bytes": 11934053,
+     "version": 1
+    },
+    "20": {
+     "bytes": 18485506,
+     "version": 1
+    },
+    "21": {
+     "bytes": 17897682,
+     "version": 1
+    },
+    "22": {
+     "bytes": 20270905,
+     "version": 1
+    },
+    "23": {
+     "bytes": 17069910,
+     "version": 1
+    },
+    "24": {
+     "bytes": 21440587,
+     "version": 1
+    },
+    "25": {
+     "bytes": 14090753,
+     "version": 1
+    },
+    "26": {
+     "bytes": 24267386,
+     "version": 1
+    },
+    "27": {
+     "bytes": 20523121,
+     "version": 1
+    },
+    "28": {
+     "bytes": 25163519,
+     "version": 1
+    },
+    "29": {
+     "bytes": 16358400,
+     "version": 1
+    },
+    "30": {
+     "bytes": 13819522,
+     "version": 1
+    },
+    "31": {
+     "bytes": 9020761,
+     "version": 1
+    },
+    "32": {
+     "bytes": 6603916,
+     "version": 1
+    },
+    "33": {
+     "bytes": 19482432,
+     "version": 1
+    },
+    "34": {
+     "bytes": 11821681,
+     "version": 1
+    },
+    "35": {
+     "bytes": 11404159,
+     "version": 1
+    },
+    "36": {
+     "bytes": 11481003,
+     "version": 1
+    },
+    "37": {
+     "bytes": 16599607,
+     "version": 1
+    },
+    "38": {
+     "bytes": 12173555,
+     "version": 1
+    },
+    "39": {
+     "bytes": 18594891,
+     "version": 1
+    },
+    "40": {
+     "bytes": 18792573,
+     "version": 1
+    },
+    "41": {
+     "bytes": 11925965,
+     "version": 1
+    },
+    "42": {
+     "bytes": 13723820,
+     "version": 1
+    },
+    "43": {
+     "bytes": 15025289,
+     "version": 1
+    },
+    "44": {
+     "bytes": 6712964,
+     "version": 1
+    },
+    "45": {
+     "bytes": 8541778,
+     "version": 1
+    },
+    "46": {
+     "bytes": 9234544,
+     "version": 1
+    },
+    "47": {
+     "bytes": 8700390,
+     "version": 1
+    },
+    "48": {
+     "bytes": 8177956,
+     "version": 1
+    },
+    "49": {
+     "bytes": 6170929,
+     "version": 1
+    },
+    "50": {
+     "bytes": 6287290,
+     "version": 1
+    },
+    "51": {
+     "bytes": 5520520,
+     "version": 1
+    },
+    "52": {
+     "bytes": 4866821,
+     "version": 1
+    },
+    "53": {
+     "bytes": 5492521,
+     "version": 1
+    },
+    "54": {
+     "bytes": 5867645,
+     "version": 1
+    },
+    "55": {
+     "bytes": 8261059,
+     "version": 1
+    },
+    "56": {
+     "bytes": 7998762,
+     "version": 1
+    },
+    "57": {
+     "bytes": 8851076,
+     "version": 1
+    },
+    "58": {
+     "bytes": 7952478,
+     "version": 1
+    },
+    "59": {
+     "bytes": 6688979,
+     "version": 1
+    },
+    "60": {
+     "bytes": 4815704,
+     "version": 1
+    },
+    "61": {
+     "bytes": 3331947,
+     "version": 1
+    },
+    "62": {
+     "bytes": 2617453,
+     "version": 1
+    },
+    "63": {
+     "bytes": 3083684,
+     "version": 1
+    },
+    "64": {
+     "bytes": 4023246,
+     "version": 1
+    },
+    "65": {
+     "bytes": 4317290,
+     "version": 1
+    },
+    "66": {
+     "bytes": 4605263,
+     "version": 1
+    },
+    "67": {
+     "bytes": 5350250,
+     "version": 1
+    },
+    "68": {
+     "bytes": 5437570,
+     "version": 1
+    },
+    "69": {
+     "bytes": 3825501,
+     "version": 1
+    },
+    "70": {
+     "bytes": 3484459,
+     "version": 1
+    },
+    "71": {
+     "bytes": 3337360,
+     "version": 1
+    },
+    "72": {
+     "bytes": 4096584,
+     "version": 1
+    },
+    "73": {
+     "bytes": 3033934,
+     "version": 1
+    },
+    "74": {
+     "bytes": 3549853,
+     "version": 1
+    },
+    "75": {
+     "bytes": 2428700,
+     "version": 1
+    },
+    "76": {
+     "bytes": 4172022,
+     "version": 1
+    },
+    "77": {
+     "bytes": 3571593,
+     "version": 1
+    },
+    "78": {
+     "bytes": 3210075,
+     "version": 1
+    },
+    "79": {
+     "bytes": 3202122,
+     "version": 1
+    },
+    "80": {
+     "bytes": 2254829,
+     "version": 1
+    },
+    "81": {
+     "bytes": 1718601,
+     "version": 1
+    },
+    "82": {
+     "bytes": 1419778,
+     "version": 1
+    },
+    "83": {
+     "bytes": 3237668,
+     "version": 1
+    },
+    "84": {
+     "bytes": 1835638,
+     "version": 1
+    },
+    "85": {
+     "bytes": 1883916,
+     "version": 1
+    },
+    "86": {
+     "bytes": 1061587,
+     "version": 1
+    },
+    "87": {
+     "bytes": 1256773,
+     "version": 1
+    },
+    "88": {
+     "bytes": 1735118,
+     "version": 1
+    },
+    "89": {
+     "bytes": 2572913,
+     "version": 1
+    },
+    "90": {
+     "bytes": 1435031,
+     "version": 1
+    },
+    "91": {
+     "bytes": 983853,
+     "version": 1
+    },
+    "92": {
+     "bytes": 1296895,
+     "version": 1
+    },
+    "93": {
+     "bytes": 710931,
+     "version": 1
+    },
+    "94": {
+     "bytes": 458279,
+     "version": 1
+    },
+    "95": {
+     "bytes": 632777,
+     "version": 1
+    },
+    "96": {
+     "bytes": 1209126,
+     "version": 1
+    },
+    "97": {
+     "bytes": 491720,
+     "version": 1
+    },
+    "98": {
+     "bytes": 1446335,
+     "version": 1
+    },
+    "99": {
+     "bytes": 662662,
+     "version": 1
+    },
+    "100": {
+     "bytes": 710512,
+     "version": 1
+    },
+    "101": {
+     "bytes": 678957,
+     "version": 1
+    },
+    "102": {
+     "bytes": 555035,
+     "version": 1
+    },
+    "103": {
+     "bytes": 280235,
+     "version": 1
+    },
+    "104": {
+     "bytes": 588888,
+     "version": 1
+    },
+    "105": {
+     "bytes": 417323,
+     "version": 1
+    },
+    "106": {
+     "bytes": 366334,
+     "version": 1
+    },
+    "107": {
+     "bytes": 498613,
+     "version": 1
+    },
+    "108": {
+     "bytes": 224855,
+     "version": 1
+    },
+    "109": {
+     "bytes": 479180,
+     "version": 1
+    },
+    "110": {
+     "bytes": 350034,
+     "version": 1
+    },
+    "111": {
+     "bytes": 391200,
+     "version": 1
+    },
+    "112": {
+     "bytes": 244708,
+     "version": 1
+    },
+    "113": {
+     "bytes": 337283,
+     "version": 1
+    },
+    "114": {
+     "bytes": 414814,
+     "version": 1
+    }
+   }
+  },
+  {
+   "id": "minshawi",
+   "name": "Mohamed Siddiq Al-Minshawi",
+   "arabicName": "محمد صديق المنشاوي",
+   "content": "arabic",
+   "allowVideoExport": true,
+   "layout": "foundation",
+   "verseUrl": "https://verses.quran.foundation/Minshawi/Murattal/mp3/{surah}{ayah}.mp3",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 708835,
+     "version": 1
+    },
+    "2": {
+     "bytes": 131498451,
+     "version": 1
+    },
+    "3": {
+     "bytes": 83353413,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "4": {
+     "bytes": 82735526,
+     "version": 1
+    },
+    "5": {
+     "bytes": 64531249,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "6": {
+     "bytes": 63793040,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "7": {
+     "bytes": 69984918,
+     "version": 1
+    },
+    "8": {
+     "bytes": 28511616,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "9": {
+     "bytes": 51838018,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "10": {
+     "bytes": 41629023,
+     "version": 1
+    },
+    "11": {
+     "bytes": 45972153,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "12": {
+     "bytes": 43248868,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "13": {
+     "bytes": 18406703,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "14": {
+     "bytes": 17829401,
+     "version": 1
+    },
+    "15": {
+     "bytes": 13769507,
+     "version": 1
+    },
+    "16": {
+     "bytes": 35656311,
+     "version": 1
+    },
+    "17": {
+     "bytes": 30761503,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "18": {
+     "bytes": 33582595,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "19": {
+     "bytes": 20271565,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "20": {
+     "bytes": 26090117,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "21": {
+     "bytes": 27485251,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "22": {
+     "bytes": 26550520,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "23": {
+     "bytes": 22589208,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "24": {
+     "bytes": 27957250,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "25": {
+     "bytes": 17308062,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "26": {
+     "bytes": 25911303,
+     "version": 1
+    },
+    "27": {
+     "bytes": 23515970,
+     "version": 1
+    },
+    "28": {
+     "bytes": 28449335,
+     "version": 1
+    },
+    "29": {
+     "bytes": 19844048,
+     "version": 1
+    },
+    "30": {
+     "bytes": 16531408,
+     "version": 1
+    },
+    "31": {
+     "bytes": 10113653,
+     "version": 1
+    },
+    "32": {
+     "bytes": 7201226,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "33": {
+     "bytes": 26475902,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "34": {
+     "bytes": 17265411,
+     "version": 1
+    },
+    "35": {
+     "bytes": 16025010,
+     "version": 1
+    },
+    "36": {
+     "bytes": 15292177,
+     "version": 1
+    },
+    "37": {
+     "bytes": 19997280,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "38": {
+     "bytes": 15999584,
+     "version": 1
+    },
+    "39": {
+     "bytes": 24153141,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "40": {
+     "bytes": 22963653,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "41": {
+     "bytes": 15527537,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "42": {
+     "bytes": 16249221,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "43": {
+     "bytes": 16445255,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "44": {
+     "bytes": 6937025,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "45": {
+     "bytes": 9244266,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "46": {
+     "bytes": 11556999,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "47": {
+     "bytes": 10356588,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "48": {
+     "bytes": 11588414,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "49": {
+     "bytes": 7517337,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "50": {
+     "bytes": 7076922,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "51": {
+     "bytes": 6997754,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "52": {
+     "bytes": 6030865,
+     "version": 1
+    },
+    "53": {
+     "bytes": 6766044,
+     "version": 1
+    },
+    "54": {
+     "bytes": 7265865,
+     "version": 1
+    },
+    "55": {
+     "bytes": 8542749,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "56": {
+     "bytes": 10088572,
+     "version": 1
+    },
+    "57": {
+     "bytes": 13564524,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "58": {
+     "bytes": 9517364,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "59": {
+     "bytes": 9163611,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "60": {
+     "bytes": 7542611,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "61": {
+     "bytes": 4271791,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "62": {
+     "bytes": 3364434,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "63": {
+     "bytes": 3659515,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "64": {
+     "bytes": 4599148,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "65": {
+     "bytes": 5993945,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "66": {
+     "bytes": 5810460,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "67": {
+     "bytes": 6671671,
+     "version": 1
+    },
+    "68": {
+     "bytes": 6871764,
+     "version": 1
+    },
+    "69": {
+     "bytes": 6327999,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "70": {
+     "bytes": 5307573,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "71": {
+     "bytes": 5333947,
+     "version": 1
+    },
+    "72": {
+     "bytes": 6043638,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "73": {
+     "bytes": 4364090,
+     "version": 1
+    },
+    "74": {
+     "bytes": 6022140,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "75": {
+     "bytes": 3792792,
+     "version": 1
+    },
+    "76": {
+     "bytes": 6389676,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "77": {
+     "bytes": 4972300,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "78": {
+     "bytes": 5015743,
+     "version": 1
+    },
+    "79": {
+     "bytes": 4760717,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "80": {
+     "bytes": 3788034,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "81": {
+     "bytes": 2639910,
+     "version": 1
+    },
+    "82": {
+     "bytes": 2063517,
+     "version": 1
+    },
+    "83": {
+     "bytes": 4558818,
+     "version": 1
+    },
+    "84": {
+     "bytes": 2846704,
+     "version": 1
+    },
+    "85": {
+     "bytes": 2878919,
+     "version": 1
+    },
+    "86": {
+     "bytes": 1676648,
+     "version": 1
+    },
+    "87": {
+     "bytes": 1858716,
+     "version": 1
+    },
+    "88": {
+     "bytes": 2419674,
+     "version": 1
+    },
+    "89": {
+     "bytes": 3598836,
+     "version": 1
+    },
+    "90": {
+     "bytes": 2097498,
+     "version": 1
+    },
+    "91": {
+     "bytes": 1581098,
+     "version": 1
+    },
+    "92": {
+     "bytes": 2051652,
+     "version": 1
+    },
+    "93": {
+     "bytes": 1115397,
+     "version": 1
+    },
+    "94": {
+     "bytes": 700816,
+     "version": 1
+    },
+    "95": {
+     "bytes": 901018,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "96": {
+     "bytes": 1797693,
+     "version": 1
+    },
+    "97": {
+     "bytes": 770648,
+     "version": 1
+    },
+    "98": {
+     "bytes": 2465438,
+     "version": 1
+    },
+    "99": {
+     "bytes": 995895,
+     "version": 1
+    },
+    "100": {
+     "bytes": 1056046,
+     "version": 1
+    },
+    "101": {
+     "bytes": 1010490,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "102": {
+     "bytes": 787749,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "103": {
+     "bytes": 427248,
+     "version": 1
+    },
+    "104": {
+     "bytes": 896549,
+     "version": 1
+    },
+    "105": {
+     "bytes": 600540,
+     "version": 1
+    },
+    "106": {
+     "bytes": 532702,
+     "version": 1
+    },
+    "107": {
+     "bytes": 676446,
+     "version": 1
+    },
+    "108": {
+     "bytes": 333625,
+     "version": 1
+    },
+    "109": {
+     "bytes": 733576,
+     "version": 1
+    },
+    "110": {
+     "bytes": 522125,
+     "version": 1
+    },
+    "111": {
+     "bytes": 576715,
+     "version": 1
+    },
+    "112": {
+     "bytes": 303660,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "113": {
+     "bytes": 482257,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "114": {
+     "bytes": 520419,
+     "version": 1,
+     "wolofGain": -1
+    }
+   }
+  },
+  {
+   "id": "abdulbasit",
+   "name": "Abdul Basit Abdul Samad",
+   "arabicName": "عبد الباسط عبد الصمد",
+   "content": "arabic",
+   "allowVideoExport": true,
+   "layout": "foundation",
+   "verseUrl": "https://verses.quran.foundation/AbdulBaset/Murattal/mp3/{surah}{ayah}.mp3",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 1003998,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "2": {
+     "bytes": 232594661,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "3": {
+     "bytes": 126446052,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "4": {
+     "bytes": 126810994,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "5": {
+     "bytes": 97560891,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "6": {
+     "bytes": 116641890,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "7": {
+     "bytes": 136890364,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "8": {
+     "bytes": 39921276,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "9": {
+     "bytes": 78540594,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "10": {
+     "bytes": 57110022,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "11": {
+     "bytes": 58453462,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "12": {
+     "bytes": 52949910,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "13": {
+     "bytes": 25597900,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "14": {
+     "bytes": 24352698,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "15": {
+     "bytes": 20049764,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "16": {
+     "bytes": 59095459,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "17": {
+     "bytes": 53408203,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "18": {
+     "bytes": 55967867,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "19": {
+     "bytes": 33797149,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "20": {
+     "bytes": 45857916,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "21": {
+     "bytes": 43950335,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "22": {
+     "bytes": 44861312,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "23": {
+     "bytes": 36901801,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "24": {
+     "bytes": 39736804,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "25": {
+     "bytes": 24281919,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "26": {
+     "bytes": 44498578,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "27": {
+     "bytes": 44893952,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "28": {
+     "bytes": 53984551,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "29": {
+     "bytes": 35699958,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "30": {
+     "bytes": 28139804,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "31": {
+     "bytes": 14790204,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "32": {
+     "bytes": 10785434,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "33": {
+     "bytes": 38269038,
+     "version": 1
+    },
+    "34": {
+     "bytes": 24655139,
+     "version": 1
+    },
+    "35": {
+     "bytes": 23326130,
+     "version": 1
+    },
+    "36": {
+     "bytes": 20935461,
+     "version": 1
+    },
+    "37": {
+     "bytes": 27413753,
+     "version": 1
+    },
+    "38": {
+     "bytes": 23781775,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "39": {
+     "bytes": 41182679,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "40": {
+     "bytes": 40770806,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "41": {
+     "bytes": 28923337,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "42": {
+     "bytes": 31091791,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "43": {
+     "bytes": 31867533,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "44": {
+     "bytes": 13135778,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "45": {
+     "bytes": 18043146,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "46": {
+     "bytes": 24344878,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "47": {
+     "bytes": 20273922,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "48": {
+     "bytes": 19342394,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "49": {
+     "bytes": 12110501,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "50": {
+     "bytes": 11881363,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "51": {
+     "bytes": 12805509,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "52": {
+     "bytes": 11103844,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "53": {
+     "bytes": 12259075,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "54": {
+     "bytes": 12990444,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "55": {
+     "bytes": 14832826,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "56": {
+     "bytes": 14912243,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "57": {
+     "bytes": 19274058,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "58": {
+     "bytes": 16158530,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "59": {
+     "bytes": 16583850,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "60": {
+     "bytes": 13971242,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "61": {
+     "bytes": 7585372,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "62": {
+     "bytes": 6043972,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "63": {
+     "bytes": 6579377,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "64": {
+     "bytes": 8469867,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "65": {
+     "bytes": 10322331,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "66": {
+     "bytes": 10300387,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "67": {
+     "bytes": 11718946,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "68": {
+     "bytes": 11208926,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "69": {
+     "bytes": 10067898,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "70": {
+     "bytes": 8424294,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "71": {
+     "bytes": 8528826,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "72": {
+     "bytes": 9950723,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "73": {
+     "bytes": 7135370,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "74": {
+     "bytes": 9769987,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "75": {
+     "bytes": 6062104,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "76": {
+     "bytes": 8808197,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "77": {
+     "bytes": 6879031,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "78": {
+     "bytes": 6621334,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "79": {
+     "bytes": 6231519,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "80": {
+     "bytes": 5132609,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "81": {
+     "bytes": 3567360,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "82": {
+     "bytes": 2839458,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "83": {
+     "bytes": 6105478,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "84": {
+     "bytes": 3561833,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "85": {
+     "bytes": 3487470,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "86": {
+     "bytes": 2215398,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "87": {
+     "bytes": 2522855,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "88": {
+     "bytes": 3126238,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "89": {
+     "bytes": 4623880,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "90": {
+     "bytes": 2726737,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "91": {
+     "bytes": 2039599,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "92": {
+     "bytes": 2712445,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "93": {
+     "bytes": 1535028,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "94": {
+     "bytes": 934664,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "95": {
+     "bytes": 1200486,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "96": {
+     "bytes": 2426933,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "97": {
+     "bytes": 976285,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "98": {
+     "bytes": 2964065,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "99": {
+     "bytes": 1307692,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "100": {
+     "bytes": 1390205,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "101": {
+     "bytes": 1333782,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "102": {
+     "bytes": 1090772,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "103": {
+     "bytes": 551591,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "104": {
+     "bytes": 1208765,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "105": {
+     "bytes": 812654,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "106": {
+     "bytes": 726008,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "107": {
+     "bytes": 938925,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "108": {
+     "bytes": 443758,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "109": {
+     "bytes": 975786,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "110": {
+     "bytes": 663814,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "111": {
+     "bytes": 790711,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "112": {
+     "bytes": 434481,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "113": {
+     "bytes": 692908,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "114": {
+     "bytes": 822813,
+     "version": 1,
+     "wolofGain": -5
+    }
+   }
+  },
+  {
+   "id": "alafasy",
+   "name": "Mishary Rashid Alafasy",
+   "arabicName": "مشاري راشد العفاسي",
+   "content": "arabic",
+   "allowVideoExport": true,
+   "layout": "foundation",
+   "verseUrl": "https://verses.quran.foundation/Alafasy/mp3/{surah}{ayah}.mp3",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 796680,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "2": {
+     "bytes": 116528128,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "3": {
+     "bytes": 76927341,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "4": {
+     "bytes": 76549895,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "5": {
+     "bytes": 60329330,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "6": {
+     "bytes": 69639638,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "7": {
+     "bytes": 76944486,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "8": {
+     "bytes": 29324859,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "9": {
+     "bytes": 58063752,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "10": {
+     "bytes": 43229648,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "11": {
+     "bytes": 44548413,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "12": {
+     "bytes": 40462597,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "13": {
+     "bytes": 19574839,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "14": {
+     "bytes": 19639089,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "15": {
+     "bytes": 15471718,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "16": {
+     "bytes": 40698802,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "17": {
+     "bytes": 32128398,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "18": {
+     "bytes": 32142988,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "19": {
+     "bytes": 20560655,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "20": {
+     "bytes": 26252100,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "21": {
+     "bytes": 25316717,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "22": {
+     "bytes": 28450025,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "23": {
+     "bytes": 23994633,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "24": {
+     "bytes": 31513150,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "25": {
+     "bytes": 19019908,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "26": {
+     "bytes": 31737747,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "27": {
+     "bytes": 26948950,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "28": {
+     "bytes": 32721585,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "29": {
+     "bytes": 21901560,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "30": {
+     "bytes": 18740651,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "31": {
+     "bytes": 10603876,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "32": {
+     "bytes": 7787577,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "33": {
+     "bytes": 25716364,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "34": {
+     "bytes": 16805578,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "35": {
+     "bytes": 15619108,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "36": {
+     "bytes": 17094293,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "37": {
+     "bytes": 23489413,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "38": {
+     "bytes": 17138392,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "39": {
+     "bytes": 26233213,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "40": {
+     "bytes": 25256870,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "41": {
+     "bytes": 18549300,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "42": {
+     "bytes": 18805386,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "43": {
+     "bytes": 19807191,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "44": {
+     "bytes": 9350235,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "45": {
+     "bytes": 10372704,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "46": {
+     "bytes": 15383363,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "47": {
+     "bytes": 11882917,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "48": {
+     "bytes": 11633094,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "49": {
+     "bytes": 8089913,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "50": {
+     "bytes": 9112316,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "51": {
+     "bytes": 8985483,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "52": {
+     "bytes": 8024456,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "53": {
+     "bytes": 7648686,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "54": {
+     "bytes": 7997629,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "55": {
+     "bytes": 11239723,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "56": {
+     "bytes": 11881068,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "57": {
+     "bytes": 13302003,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "58": {
+     "bytes": 9839162,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "59": {
+     "bytes": 10351287,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "60": {
+     "bytes": 7298085,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "61": {
+     "bytes": 4741556,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "62": {
+     "bytes": 3487298,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "63": {
+     "bytes": 4183618,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "64": {
+     "bytes": 5264508,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "65": {
+     "bytes": 5857254,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "66": {
+     "bytes": 5804172,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "67": {
+     "bytes": 7270146,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "68": {
+     "bytes": 7404166,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "69": {
+     "bytes": 6592908,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "70": {
+     "bytes": 5196331,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "71": {
+     "bytes": 4600804,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "72": {
+     "bytes": 5450514,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "73": {
+     "bytes": 3981630,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "74": {
+     "bytes": 5328718,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "75": {
+     "bytes": 3495986,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "76": {
+     "bytes": 5149964,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "77": {
+     "bytes": 4703481,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "78": {
+     "bytes": 4749758,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "79": {
+     "bytes": 3970709,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "80": {
+     "bytes": 3410137,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "81": {
+     "bytes": 2183455,
+     "version": 1
+    },
+    "82": {
+     "bytes": 1943116,
+     "version": 1
+    },
+    "83": {
+     "bytes": 4766490,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "84": {
+     "bytes": 2486803,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "85": {
+     "bytes": 3044397,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "86": {
+     "bytes": 1564610,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "87": {
+     "bytes": 1688578,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "88": {
+     "bytes": 2106171,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "89": {
+     "bytes": 3287829,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "90": {
+     "bytes": 1858398,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "91": {
+     "bytes": 1324448,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "92": {
+     "bytes": 1754871,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "93": {
+     "bytes": 1032206,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "94": {
+     "bytes": 697042,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "95": {
+     "bytes": 1099118,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "96": {
+     "bytes": 1496736,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "97": {
+     "bytes": 722574,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "98": {
+     "bytes": 1963038,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "99": {
+     "bytes": 949907,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "100": {
+     "bytes": 1114961,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "101": {
+     "bytes": 1005040,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "102": {
+     "bytes": 996299,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "103": {
+     "bytes": 470292,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "104": {
+     "bytes": 914507,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "105": {
+     "bytes": 781089,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "106": {
+     "bytes": 676890,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "107": {
+     "bytes": 921359,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "108": {
+     "bytes": 396731,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "109": {
+     "bytes": 862718,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "110": {
+     "bytes": 550959,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "111": {
+     "bytes": 657790,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "112": {
+     "bytes": 362586,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "113": {
+     "bytes": 530732,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "114": {
+     "bytes": 804621,
+     "version": 1,
+     "wolofGain": -2
+    }
+   }
+  },
+  {
+   "id": "sudais",
+   "name": "Abdul Rahman As-Sudais",
+   "arabicName": "عبد الرحمن السديس",
+   "content": "arabic",
+   "allowVideoExport": true,
+   "layout": "foundation",
+   "verseUrl": "https://verses.quran.foundation/Sudais/mp3/{surah}{ayah}.mp3",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 845894,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "2": {
+     "bytes": 143282998,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "3": {
+     "bytes": 79892442,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "4": {
+     "bytes": 87903978,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "5": {
+     "bytes": 64857274,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "6": {
+     "bytes": 68089468,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "7": {
+     "bytes": 77449238,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "8": {
+     "bytes": 28982008,
+     "version": 1
+    },
+    "9": {
+     "bytes": 59053322,
+     "version": 1
+    },
+    "10": {
+     "bytes": 42136652,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "11": {
+     "bytes": 45354200,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "12": {
+     "bytes": 39261280,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "13": {
+     "bytes": 21432760,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "14": {
+     "bytes": 18891282,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "15": {
+     "bytes": 15961064,
+     "version": 1
+    },
+    "16": {
+     "bytes": 41704714,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "17": {
+     "bytes": 36666464,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "18": {
+     "bytes": 34219094,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "19": {
+     "bytes": 22717406,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "20": {
+     "bytes": 27649360,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "21": {
+     "bytes": 27645034,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "22": {
+     "bytes": 28584726,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "23": {
+     "bytes": 24059046,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "24": {
+     "bytes": 31582858,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "25": {
+     "bytes": 20409100,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "26": {
+     "bytes": 29108456,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "27": {
+     "bytes": 21892012,
+     "version": 1
+    },
+    "28": {
+     "bytes": 31609722,
+     "version": 1
+    },
+    "29": {
+     "bytes": 21779132,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "30": {
+     "bytes": 17283682,
+     "version": 1
+    },
+    "31": {
+     "bytes": 12489054,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "32": {
+     "bytes": 8419638,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "33": {
+     "bytes": 34550500,
+     "version": 1
+    },
+    "34": {
+     "bytes": 20836902,
+     "version": 1
+    },
+    "35": {
+     "bytes": 16753100,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "36": {
+     "bytes": 18191176,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "37": {
+     "bytes": 20731686,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "38": {
+     "bytes": 16716666,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "39": {
+     "bytes": 27237112,
+     "version": 1
+    },
+    "40": {
+     "bytes": 29098844,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "41": {
+     "bytes": 18356774,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "42": {
+     "bytes": 21506588,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "43": {
+     "bytes": 23200644,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "44": {
+     "bytes": 9421400,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "45": {
+     "bytes": 12034428,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "46": {
+     "bytes": 15229288,
+     "version": 1
+    },
+    "47": {
+     "bytes": 13351302,
+     "version": 1
+    },
+    "48": {
+     "bytes": 9326892,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "49": {
+     "bytes": 5947582,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "50": {
+     "bytes": 10625484,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "51": {
+     "bytes": 9794146,
+     "version": 1
+    },
+    "52": {
+     "bytes": 8167924,
+     "version": 1
+    },
+    "53": {
+     "bytes": 9618038,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "54": {
+     "bytes": 8407600,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "55": {
+     "bytes": 11526934,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "56": {
+     "bytes": 9245642,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "57": {
+     "bytes": 12687660,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "58": {
+     "bytes": 11847910,
+     "version": 1
+    },
+    "59": {
+     "bytes": 11192570,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "60": {
+     "bytes": 8820876,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "61": {
+     "bytes": 5591190,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "62": {
+     "bytes": 4362360,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "63": {
+     "bytes": 4759672,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "64": {
+     "bytes": 5902526,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "65": {
+     "bytes": 6916226,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "66": {
+     "bytes": 6764674,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "67": {
+     "bytes": 8616246,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "68": {
+     "bytes": 8010258,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "69": {
+     "bytes": 7877138,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "70": {
+     "bytes": 7035330,
+     "version": 1
+    },
+    "71": {
+     "bytes": 6123810,
+     "version": 1
+    },
+    "72": {
+     "bytes": 6508834,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "73": {
+     "bytes": 4905170,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "74": {
+     "bytes": 6246970,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "75": {
+     "bytes": 3899802,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "76": {
+     "bytes": 6041920,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "77": {
+     "bytes": 5048830,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "78": {
+     "bytes": 5118362,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "79": {
+     "bytes": 4352470,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "80": {
+     "bytes": 3623342,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "81": {
+     "bytes": 2486572,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "82": {
+     "bytes": 1841352,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "83": {
+     "bytes": 4131186,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "84": {
+     "bytes": 2588932,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "85": {
+     "bytes": 2662630,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "86": {
+     "bytes": 1687732,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "87": {
+     "bytes": 1757384,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "88": {
+     "bytes": 2464014,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "89": {
+     "bytes": 3533110,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "90": {
+     "bytes": 1931474,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "91": {
+     "bytes": 1458336,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "92": {
+     "bytes": 1861852,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "93": {
+     "bytes": 1103992,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "94": {
+     "bytes": 628826,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "95": {
+     "bytes": 909402,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "96": {
+     "bytes": 1712328,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "97": {
+     "bytes": 768060,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "98": {
+     "bytes": 2228314,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "99": {
+     "bytes": 1198170,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "100": {
+     "bytes": 1343608,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "101": {
+     "bytes": 1257592,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "102": {
+     "bytes": 1022042,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "103": {
+     "bytes": 600104,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "104": {
+     "bytes": 985188,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "105": {
+     "bytes": 825404,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "106": {
+     "bytes": 712754,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "107": {
+     "bytes": 821328,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "108": {
+     "bytes": 397352,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "109": {
+     "bytes": 723014,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "110": {
+     "bytes": 624680,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "111": {
+     "bytes": 698428,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "112": {
+     "bytes": 389170,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "113": {
+     "bytes": 596028,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "114": {
+     "bytes": 712774,
+     "version": 1,
+     "wolofGain": -6
+    }
+   }
+  },
+  {
+   "id": "shuraym",
+   "name": "Saud Ash-Shuraym",
+   "arabicName": "سعود الشريم",
+   "content": "arabic",
+   "allowVideoExport": true,
+   "layout": "foundation",
+   "verseUrl": "https://verses.quran.foundation/Shuraym/mp3/{surah}{ayah}.mp3",
+   "catalogVersion": 1,
+   "availableSurahs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+   ],
+   "surahs": {
+    "1": {
+     "bytes": 555548,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "2": {
+     "bytes": 83584289,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "3": {
+     "bytes": 45292817,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "4": {
+     "bytes": 50140580,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "5": {
+     "bytes": 38076544,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "6": {
+     "bytes": 41380002,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "7": {
+     "bytes": 46246533,
+     "version": 1
+    },
+    "8": {
+     "bytes": 17383058,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "9": {
+     "bytes": 34421658,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "10": {
+     "bytes": 23458267,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "11": {
+     "bytes": 25691961,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "12": {
+     "bytes": 24374435,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "13": {
+     "bytes": 12119781,
+     "version": 1
+    },
+    "14": {
+     "bytes": 12272652,
+     "version": 1
+    },
+    "15": {
+     "bytes": 9132690,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "16": {
+     "bytes": 24501835,
+     "version": 1
+    },
+    "17": {
+     "bytes": 20556214,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "18": {
+     "bytes": 20553578,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "19": {
+     "bytes": 12261822,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "20": {
+     "bytes": 16380112,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "21": {
+     "bytes": 15872692,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "22": {
+     "bytes": 15922674,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "23": {
+     "bytes": 14337877,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "24": {
+     "bytes": 17763247,
+     "version": 1
+    },
+    "25": {
+     "bytes": 12293406,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "26": {
+     "bytes": 18210011,
+     "version": 1
+    },
+    "27": {
+     "bytes": 15442270,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "28": {
+     "bytes": 19069098,
+     "version": 1
+    },
+    "29": {
+     "bytes": 13183054,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "30": {
+     "bytes": 10557955,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "31": {
+     "bytes": 6856941,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "32": {
+     "bytes": 4769559,
+     "version": 1,
+     "wolofGain": -6
+    },
+    "33": {
+     "bytes": 17512787,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "34": {
+     "bytes": 11324978,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "35": {
+     "bytes": 10234206,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "36": {
+     "bytes": 9877953,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "37": {
+     "bytes": 12272992,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "38": {
+     "bytes": 10185374,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "39": {
+     "bytes": 15663574,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "40": {
+     "bytes": 15977465,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "41": {
+     "bytes": 11315364,
+     "version": 1
+    },
+    "42": {
+     "bytes": 10972928,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "43": {
+     "bytes": 11998609,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "44": {
+     "bytes": 5540644,
+     "version": 1
+    },
+    "45": {
+     "bytes": 6588995,
+     "version": 1
+    },
+    "46": {
+     "bytes": 8251799,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "47": {
+     "bytes": 7282099,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "48": {
+     "bytes": 8311635,
+     "version": 1
+    },
+    "49": {
+     "bytes": 5192252,
+     "version": 1
+    },
+    "50": {
+     "bytes": 5093726,
+     "version": 1
+    },
+    "51": {
+     "bytes": 4859498,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "52": {
+     "bytes": 4170548,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "53": {
+     "bytes": 4632803,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "54": {
+     "bytes": 4704631,
+     "version": 1,
+     "wolofGain": -5
+    },
+    "55": {
+     "bytes": 6000741,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "56": {
+     "bytes": 6354967,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "57": {
+     "bytes": 7697236,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "58": {
+     "bytes": 6751333,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "59": {
+     "bytes": 5745562,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "60": {
+     "bytes": 4490694,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "61": {
+     "bytes": 2820239,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "62": {
+     "bytes": 2345472,
+     "version": 1
+    },
+    "63": {
+     "bytes": 2626758,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "64": {
+     "bytes": 3282596,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "65": {
+     "bytes": 3902915,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "66": {
+     "bytes": 3607419,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "67": {
+     "bytes": 4364139,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "68": {
+     "bytes": 4317218,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "69": {
+     "bytes": 4277093,
+     "version": 1
+    },
+    "70": {
+     "bytes": 3203168,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "71": {
+     "bytes": 3081584,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "72": {
+     "bytes": 3641649,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "73": {
+     "bytes": 2733236,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "74": {
+     "bytes": 3562896,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "75": {
+     "bytes": 2209168,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "76": {
+     "bytes": 3522915,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "77": {
+     "bytes": 2816070,
+     "version": 1
+    },
+    "78": {
+     "bytes": 2674897,
+     "version": 1
+    },
+    "79": {
+     "bytes": 2603653,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "80": {
+     "bytes": 2112457,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "81": {
+     "bytes": 1686146,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "82": {
+     "bytes": 1120203,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "83": {
+     "bytes": 2426830,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "84": {
+     "bytes": 1478326,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "85": {
+     "bytes": 1451611,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "86": {
+     "bytes": 881710,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "87": {
+     "bytes": 987710,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "88": {
+     "bytes": 1191316,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "89": {
+     "bytes": 1969650,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "90": {
+     "bytes": 1016259,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "91": {
+     "bytes": 712846,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "92": {
+     "bytes": 967486,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "93": {
+     "bytes": 584191,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "94": {
+     "bytes": 355602,
+     "version": 1,
+     "wolofGain": -4
+    },
+    "95": {
+     "bytes": 508993,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "96": {
+     "bytes": 893251,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "97": {
+     "bytes": 368592,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "98": {
+     "bytes": 1157665,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "99": {
+     "bytes": 563327,
+     "version": 1
+    },
+    "100": {
+     "bytes": 648139,
+     "version": 1
+    },
+    "101": {
+     "bytes": 553680,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "102": {
+     "bytes": 460927,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "103": {
+     "bytes": 240859,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "104": {
+     "bytes": 507031,
+     "version": 1
+    },
+    "105": {
+     "bytes": 379877,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "106": {
+     "bytes": 310368,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "107": {
+     "bytes": 418585,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "108": {
+     "bytes": 191540,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "109": {
+     "bytes": 372482,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "110": {
+     "bytes": 297701,
+     "version": 1,
+     "wolofGain": -1
+    },
+    "111": {
+     "bytes": 343515,
+     "version": 1,
+     "wolofGain": -3
+    },
+    "112": {
+     "bytes": 192921,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "113": {
+     "bytes": 292524,
+     "version": 1,
+     "wolofGain": -2
+    },
+    "114": {
+     "bytes": 364959,
+     "version": 1,
+     "wolofGain": -1
     }
    }
   }
